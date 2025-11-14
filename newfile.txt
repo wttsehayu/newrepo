@@ -6,3 +6,5 @@ Write your name on line 6, save it, and then head back to GitHub Desktop.
 Wubshet Tsehayu
 
 Here I made this addition to test how the changes are applied.
+
+Here is more addition for the trial. 
